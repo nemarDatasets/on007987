@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw resting-state EEG dataset with alternating eyes-open and eyes-closed recordings in healthy adults",
-  "description": "This dataset comprises raw resting-state EEG recordings from healthy adults with no current psychiatric or neurological diagnosis, collected at the Universidad Autónoma de Madrid. Each participant underwent a single ~20-minute session consisting of alternating eyes-open and eyes-closed conditions across four 5-minute runs. The data are provided in BIDS format without preprocessing, intended to support research on resting-state brain activity and ocular state effects on EEG.",
-  "methods_description": "EEG was recorded using a Biosemi ActiveTwo system with 128 channels at a sampling rate of 1024 Hz (2048 Hz for a subset of participants), inside a Faraday cage under dim lighting (120-150 lux). Participants completed four consecutive 5-minute runs alternating between eyes-open and eyes-closed conditions, with run order randomized across two possible sequences. During the eyes-open condition, participants fixated on a black point on a white wall. No preprocessing was applied prior to sharing, only conversion from .bdf to BIDS format.",
+  "description": "Raw resting-state EEG recordings from healthy adults with no current psychiatric or neurological diagnosis, collected at the Universidad Autónoma de Madrid. Each participant completed four consecutive 5-minute runs alternating between eyes-open and eyes-closed conditions, in one of two counterbalanced sequences. Data are shared without preprocessing, only converted to BIDS from BDF format.",
+  "methods_description": "EEG was recorded with a Biosemi ActiveTwo 128-channel system at 1024 Hz (2048 Hz for some participants) inside a Faraday cage under dim light (120-150 lux). In a single ~20-minute session, participants completed two eyes-open and two eyes-closed 5-minute runs, with order randomly assigned. They were told to sit still and avoid muscle tension. In the eyes-open condition they looked at a black fixation point on a white wall.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,12 @@
       "term": "eyes closed"
     },
     {
-      "term": "Biosemi ActiveTwo"
+      "term": "healthy adults"
     },
     {
-      "term": "healthy adults"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -54,7 +56,7 @@
     "eeg"
   ],
   "sizes": [
-    "0.0 KB (517 files)"
+    "38.16 GB (517 files)"
   ],
   "formats": [
     ".eeg",
