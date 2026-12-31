@@ -1,19 +1,29 @@
 {
-  "Name": "Raw resting-state EEG dataset with alternating eyes-open and eyes-closed recordings in healthy adults",
-  "BIDSVersion": "1.8.0",
-  "DatasetType": "raw",
+  "Acknowledgements": "We thank all participants for their time. Data collection was supported by the Department of Biological and Health Psychology of the Universidad Autónoma de Madrid",
   "Authors": [
     "Lydia Arana",
     "Enrique Stern",
     "Almudena Capilla"
   ],
+  "BIDSVersion": "1.8.0",
+  "DatasetDOI": "10.82901/nemar.on007987",
+  "DatasetType": "raw",
+  "EthicsApprovals": [
+    "Approved by the Ethics Committee for Research of the Universidad Autónoma de Madrid (CEI-UAM), approval number CEI-126-2597"
+  ],
+  "Funding": [
+    "This work was supported by Ministerio de Ciencia, Innovación y Universidades / Agencia Estatal de Investigación, Spain / FEDER/FSE+, UE (MCIU/AEI/10.13039/501100011033 /FEDER/FSE+, UE; PID2024-161032NB-I00) and the Comunidad de Madrid, Spain (IND2022/SOC-23652)"
+  ],
+  "HowToAcknowledge": "Please cite this dataset using the DOI",
   "InstitutionName": "Universidad Autónoma de Madrid",
   "License": "CC0",
-  "DatasetDOI": "10.82901/nemar.on007987",
+  "Name": "Raw resting-state EEG dataset with alternating eyes-open and eyes-closed recordings in healthy adults",
   "SourceDatasets": [
     {
-      "DOI": "doi:10.18112/openneuro.ds007987.v1.0.0"
+      "DOI": "doi:10.18112/openneuro.ds007987.v1.1.0",
+      "URL": "https://openneuro.org/datasets/ds007987/versions/1.1.0",
+      "Version": "1.1.0"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "2.0.0"
 }

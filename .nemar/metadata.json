@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw resting-state EEG dataset with alternating eyes-open and eyes-closed recordings in healthy adults",
-  "description": "Raw resting-state EEG recordings from healthy adults with no current psychiatric or neurological diagnosis, collected at the Universidad Autónoma de Madrid. Each participant completed four consecutive 5-minute runs alternating between eyes-open and eyes-closed conditions, in one of two counterbalanced sequences. Data are shared without preprocessing, only converted to BIDS from BDF format.",
-  "methods_description": "EEG was recorded with a Biosemi ActiveTwo 128-channel system at 1024 Hz (2048 Hz for some participants) inside a Faraday cage under dim light (120-150 lux). In a single ~20-minute session, participants completed two eyes-open and two eyes-closed 5-minute runs, with order randomly assigned. They were told to sit still and avoid muscle tension. In the eyes-open condition they looked at a black fixation point on a white wall.",
+  "description": "Raw resting-state EEG recordings from healthy adults with no psychiatric or neurological diagnosis, collected at the Universidad Autónoma de Madrid. Each participant completed four consecutive 5-minute runs alternating between eyes-open and eyes-closed conditions, in one of two counterbalanced sequences. Data were recorded with a 128-channel BioSemi ActiveTwo system and are shared unprocessed, converted to BIDS.",
+  "methods_description": "EEG was recorded inside a Faraday cage with a Biosemi ActiveTwo 128-channel system at 1024 Hz (2048 Hz for some participants). In a single session of about 20 minutes, participants completed two eyes-open and two eyes-closed 5-minute runs, in randomly assigned alternating order. Lighting was dim (120-150 lux). Participants were told to sit still and avoid muscle tension, and in the eyes-open condition they viewed a black fixation point on a white wall.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -26,19 +26,9 @@
     },
     {
       "term": "healthy adults"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds007987.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
     {
       "identifier": "https://github.com/nemarDatasets/on007987",
       "identifier_type": "URL",
@@ -48,6 +38,11 @@
       "identifier": "https://nemar.org/dataset/on007987",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds007987.v1.1.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -67,5 +62,15 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b702d1f1200486a19687fe724b996cb60732a7c38932008c5989e2ae939b52b1"
+  "funding_references": [
+    {
+      "funder_name": "Ministerio de Ciencia, Innovación y Universidades / Agencia Estatal de Investigación",
+      "award_number": "PID2024-161032NB-I00"
+    },
+    {
+      "funder_name": "Comunidad de Madrid",
+      "award_number": "IND2022/SOC-23652"
+    }
+  ],
+  "source_hash": "e63e504d12bbc7b9a54c63a353af3954274c832b782fc8d55122e064171406e9"
 }
